@@ -1,0 +1,15 @@
+# Thư viện quản lý biến môi trường
+python-dotenv==1.0.1
+
+# Thư viện bắn tin nhắn lên Pub/Sub (Cho Simulator của bạn)
+google-cloud-pubsub==2.20.3
+
+# Thư viện tương tác với Firebase Realtime Database
+firebase-admin==6.5.0
+
+# Apache Beam (Để viết script Dataflow cho cả 2 luồng Speed và Batch)
+apache-beam[gcp]==2.54.0
+
+# Thư viện cho Data Lake và Data Warehouse (Dành cho Member B)
+google-cloud-storage==2.15.0
+google-cloud-bigquery==3.18.0

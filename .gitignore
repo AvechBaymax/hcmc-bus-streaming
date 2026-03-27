@@ -1,0 +1,28 @@
+# Môi trường ảo (Virtual Environments)
+.venv/
+venv/
+env/
+
+# Biến môi trường chứa thông tin nhạy cảm
+.env
+
+# Chặn tuyệt đối các file JSON (Phòng hờ lỡ tay tải Service Account Key về)
+*.json
+!package.json
+!package-lock.json
+
+# File tạm của Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Thư mục chứa Data thô (Không push file CSV vài GB lên GitHub)
+data/
+*.csv
+*.zip
+*.gz
+
+# IDE / OS rác
+.vscode/
+.idea/
+.DS_Store
