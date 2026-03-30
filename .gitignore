@@ -25,4 +25,5 @@ data/
 # IDE / OS rác
 .vscode/
 .idea/
-.DS_Store
+.DS_Storevenv/
+__pycache__/
